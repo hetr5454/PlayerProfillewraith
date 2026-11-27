@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>wraithhh — MunciaAkademy</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700;800&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="grid-bg"></div>
+
+  <header class="hero">
+    <div class="hero-inner">
+      <p class="tag">// player_profile</p>
+      <h1 class="nick">wraithhh<span class="cursor">_</span></h1>
+      <p class="team">MunciaAkademy · CS2</p>
+      <div class="stats-row">
+        <div class="stat">
+          <span class="stat-label">role</span>
+          <span class="stat-value">Entry / Rifler</span>
+        </div>
+        <div class="stat">
+          <span class="stat-label">region</span>
+          <span class="stat-value">EU</span>
+        </div>
+        <div class="stat">
+          <span class="stat-label">status</span>
+          <span class="stat-value online">active</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="block">
+      <h2>// about</h2>
+      <p>
+        Играю в CS2 с [год]. Сижу на entry-роли — люблю первым заходить на сайт,
+        ломать раунд и заставлять врага играть по моим правилам. Верю в
+        механику, читаю игру по звуку и не боюсь брать ответственность на себя.
+      </p>
+    </section>
+
+    <section class="block">
+      <h2>// playstyle</h2>
+      <ul class="tags">
+        <li>aggressive entry</li>
+        <li>trade fragging</li>
+        <li>spray control</li>
+        <li>utility timing</li>
+        <li>clutch mentality</li>
+      </ul>
+    </section>
+
+    <section class="block">
+      <h2>// highlights</h2>
+      <div class="cards">
+        <div class="card">
+          <span class="card-num">01</span>
+          <p>Entry на Mirage — 3K на открытии сайта, раунд выигран 4v5.</p>
+        </div>
+        <div class="card">
+          <span class="card-num">02</span>
+          <p>1v3 clutch на Inferno, B-сайт, дефьюз с 0.4 сек.</p>
+        </div>
+        <div class="card">
+          <span class="card-num">03</span>
+          <p>Топ-фраг в матче против [team], 32 килла.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="block">
+      <h2>// contact</h2>
+      <p class="contact-line">
+        <a href="https://steamcommunity.com/id/wraithhh" target="_blank">steam</a>
+        <span class="sep">·</span>
+        <a href="https://twitter.com/wraithhh" target="_blank">twitter</a>
+        <span class="sep">·</span>
+        <a href="https://twitch.tv/wraithhh" target="_blank">twitch</a>
+        <span class="sep">·</span>
+        <a href="https://faceit.com/en/players/wraithhh" target="_blank">faceit</a>
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© <span id="year"></span> wraithhh · MunciaAkademy</p>
+    <p class="footer-sub">built in the dark, plays in the light</p>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
